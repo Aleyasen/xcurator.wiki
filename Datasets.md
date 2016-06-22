@@ -1,0 +1,5 @@
+* [ClinicalTrials](https://clinicaltrials.gov/)
+* [XRBL](https://www.xbrl.org/the-standard/)
+  * [Company Search](https://www.sec.gov/edgar/searchedgar/companysearch.html)
+* [DBLP](http://dblp.uni-trier.de/xml/)
+* [DrugBank](http://www.drugbank.ca/)
