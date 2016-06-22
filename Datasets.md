@@ -1,4 +1,5 @@
 * [ClinicalTrials](https://clinicaltrials.gov/)
+* [Bio2RDF](http://download.bio2rdf.org/release/3/release.html)
 * [XRBL](https://www.xbrl.org/the-standard/)
   * [Company Search](https://www.sec.gov/edgar/searchedgar/companysearch.html)
 * [DBLP](http://dblp.uni-trier.de/xml/)
