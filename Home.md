@@ -1,5 +1,3 @@
-Welcome to the xcurator wiki!
-
 # Introduction
 
 Once services and technologies such as social networking and IoT became popular, much of the information added to the Web came from machines or ordinary users, rather than information management professionals. This data is typically text-heavy (unstructured) or has self-describing structure (semi-structured). By requiring more complex data in different applications, needs for semi-structured data has been increased. Semi-structured data has used in all levels of applications, from persistent layer to middlewares between applications and there are many regulations and standards in each layer.  
